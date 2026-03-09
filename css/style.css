@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.timer-container {
+    text-align: center;
+    background: white;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#timer {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2c3e50;
+    letter-spacing: 5px;
+}
+
+.label {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-top: 0.5rem;
+}
+
+.note {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #95a5a6;
+}
